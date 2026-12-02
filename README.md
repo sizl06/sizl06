@@ -1,56 +1,50 @@
 <!-- Profile README · github.com/sizl06 -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:14b8a6,50:22d3ee,100:6366f1" alt=""/>
+# HARSHAL BANSAL
 
-<br/>
+### AI / ML Student · Full-Stack Developer · Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Harshal+Bansal+%F0%9F%91%8B;AI+%2F+ML+Student+%7C+Developer;I+build+ideas+into+working+software." alt="Typing introduction"/>
+Building useful things with code, learning something new every day.
 
 <p>
-  <a href="https://github.com/sizl06"><img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/harshal-bansal-690568214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sizl7@proton.me"><img src="https://img.shields.io/badge/Email-14B8A6?style=flat-square&logo=protonmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sizl06&style=flat-square&color=0d9488&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/sizl06"><img src="https://img.shields.io/badge/GitHub-sizl06-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/harshal-bansal-690568214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sizl7@proton.me"><img src="https://img.shields.io/badge/Email-Say%20hello-0F766E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
 </p>
-
-**Computer Science · AI & ML · Full-Stack Engineering**
-
-*Curious mind. Builder mindset. Always learning.*
 
 </div>
 
 ---
 
-## 01 / about me
+## 01 · About me
 
-```yaml
-name: Harshal Bansal
-education: B.Tech CSE (AI & ML) — Chitkara University
-location: Punjab, India
-interests:
-  - Machine Learning & Agentic AI
-  - Backend Engineering & APIs
-  - Full-Stack Product Development
-  - Data Structures & System Design
-currently_learning: [DSA, System Design, Agentic AI, Cloud]
-```
+- 🎓 B.Tech CSE (AI & ML) student at **Chitkara University**
+- 🧠 Interested in **Machine Learning, Agentic AI, and backend engineering**
+- 🛠️ I enjoy building end-to-end products — from interfaces and APIs to databases and model services
+- 🌱 Currently improving my **DSA, system design, and full-stack engineering** skills
+- 📍 Punjab, India
 
-I like understanding how things work under the hood and turning ideas into useful products — from a clean interface to the APIs, databases, and AI services behind it.
-
-## 02 / featured build
+## 02 · Featured project
 
 <div align="center">
-  <a href="https://github.com/sizl06/CampusConnect">
-    <img width="88%" src="https://github-readme-stats.vercel.app/api/pin/?username=sizl06&repo=CampusConnect&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&icon_color=5eead4" alt="CampusConnect repository card"/>
-  </a>
+
+### 🚀 [CampusConnect](https://github.com/sizl06/CampusConnect)
+
+*A full-stack campus events platform*
+
 </div>
 
-**CampusConnect** — A full-stack campus events platform featuring event discovery, RSVPs, authentication, admin workflows, and a placement-prediction demo.
+Discover campus events, RSVP to activities, manage events through admin workflows, and explore a placement-prediction demonstration.
 
-`React` `Vite` `Express` `PostgreSQL` `FastAPI` `Python` `Docker`
+**Built with**
 
-## 03 / tech toolbox
+`React` · `Vite` · `Express` · `PostgreSQL` · `FastAPI` · `Python` · `Docker`
+
+[→ Explore the source code](https://github.com/sizl06/CampusConnect)
+
+## 03 · Tech toolbox
 
 <div align="center">
 
@@ -68,29 +62,23 @@ I like understanding how things work under the hood and turning ideas into usefu
 
 </div>
 
-## 04 / GitHub dashboard
+## 04 · Currently learning
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sizl06&show_icons=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&icon_color=5eead4" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sizl06&layout=compact&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9" alt="Most used languages"/>
-</div>
+- Data Structures & Algorithms
+- System Design
+- Agentic AI
+- Cloud and deployment
 
-<div align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=sizl06&hide_border=true&background=0D1117&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Contribution streak"/>
-</div>
-
-## 05 / let's connect
+## 05 · Let's connect
 
 <div align="center">
 
 Open to learning, collaborating, and building interesting things.
 
-<a href="https://github.com/sizl06?tab=repositories">Explore my repositories →</a>
+[**Explore all my repositories →**](https://github.com/sizl06?tab=repositories)
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0:6366f1,50:22d3ee,100:14b8a6" alt=""/>
-
-<sub><i>“Stay curious. Build consistently. Make it useful.”</i></sub>
+*“Stay curious. Build consistently. Make it useful.”*
 
 </div>
