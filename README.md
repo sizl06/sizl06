@@ -1,84 +1,127 @@
-<!-- Profile README · github.com/sizl06 -->
+<!--
+  HARSHAL BANSAL · GitHub Profile
+  Visual direction: editorial dark / minimal / electric mint
+-->
 
 <div align="center">
 
-# HARSHAL BANSAL
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1220,45:123C3A,100:14B8A6&text=HARSHAL%20BANSAL&fontColor=F8FAFC&fontSize=46&fontAlignY=42&desc=CODE%20%E2%80%A2%20AI%20%E2%80%A2%20BUILD%20%E2%80%A2%20REPEAT&descAlignY=63&descSize=13&animation=fadeIn" alt="Animated Harshal Bansal banner"/>
 
-### AI / ML Student · Full-Stack Developer · Problem Solver
+<br/>
 
-Building useful things with code, learning something new every day.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1000&color=5EEAD4&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Student;Full-Stack+Developer;Turning+ideas+into+useful+software;Always+learning.+Always+building." alt="Animated introduction"/>
 
-<p>
-  <a href="https://github.com/sizl06"><img src="https://img.shields.io/badge/GitHub-sizl06-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/harshal-bansal-690568214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sizl7@proton.me"><img src="https://img.shields.io/badge/Email-Say%20hello-0F766E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
-</p>
+<br/>
+
+<a href="https://github.com/sizl06"><img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/harshal-bansal-690568214/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="mailto:sizl7@proton.me"><img src="https://img.shields.io/badge/LET'S_TALK-0F766E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<sub>COMPUTER SCIENCE&nbsp; / &nbsp;ARTIFICIAL INTELLIGENCE&nbsp; / &nbsp;PRODUCT BUILDING</sub>
 
 </div>
 
 ---
 
-## 01 · About me
+## 01 &nbsp; / &nbsp; THE PERSON
 
-- 🎓 B.Tech CSE (AI & ML) student at **Chitkara University**
-- 🧠 Interested in **Machine Learning, Agentic AI, and backend engineering**
-- 🛠️ I enjoy building end-to-end products — from interfaces and APIs to databases and model services
-- 🌱 Currently improving my **DSA, system design, and full-stack engineering** skills
-- 📍 Punjab, India
+<table>
+<tr>
+<td width="58%" valign="top">
 
-## 02 · Featured project
+### Curious by default. Builder by choice.
+
+I'm a **B.Tech CSE (AI & ML)** student at **Chitkara University**, interested in the intersection of intelligent systems and thoughtful software engineering.
+
+I enjoy taking an idea from a rough concept to a working product — designing the interface, building the APIs, connecting the data, and making the pieces work together.
+
+</td>
+<td width="42%" valign="top">
+
+### CURRENT FOCUS
+
+- Machine Learning & Agentic AI
+- Backend Engineering
+- Data Structures & Algorithms
+- System Design
+- Full-Stack Development
+
+<br/>
+
+<sub>BASED IN PUNJAB, INDIA 🇮🇳</sub>
+
+</td>
+</tr>
+</table>
+
+## 02 &nbsp; / &nbsp; SELECTED WORK
 
 <div align="center">
 
-### 🚀 [CampusConnect](https://github.com/sizl06/CampusConnect)
-
-*A full-stack campus events platform*
+<a href="https://github.com/sizl06/CampusConnect">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:111827,100:164E63&text=CAMPUSCONNECT&fontColor=F8FAFC&fontSize=28&fontAlignY=50&desc=FULL-STACK%20CAMPUS%20EVENTS%20PLATFORM&descSize=11&descAlignY=78" width="100%" alt="CampusConnect project banner"/>
+</a>
 
 </div>
 
-Discover campus events, RSVP to activities, manage events through admin workflows, and explore a placement-prediction demonstration.
+### CampusConnect
 
-**Built with**
+A full-stack campus events platform for discovering events, RSVPing to activities, and managing events through admin workflows. Includes a placement-prediction demonstration.
 
-`React` · `Vite` · `Express` · `PostgreSQL` · `FastAPI` · `Python` · `Docker`
+**THE STACK**
 
-[→ Explore the source code](https://github.com/sizl06/CampusConnect)
+`React` &nbsp; `Vite` &nbsp; `Express` &nbsp; `PostgreSQL` &nbsp; `FastAPI` &nbsp; `Python` &nbsp; `Docker`
 
-## 03 · Tech toolbox
+[VIEW PROJECT &nbsp; ↗](https://github.com/sizl06/CampusConnect)
+
+## 03 &nbsp; / &nbsp; THE TOOLKIT
 
 <div align="center">
 
-**Languages**
+<sub>LANGUAGES</sub>
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css&theme=dark" alt="Python, C++, Java, JavaScript, TypeScript, HTML and CSS"/>
 
-**Frameworks · Databases · Tools**
+<br/><br/>
+
+<sub>FRAMEWORKS · DATABASES · TOOLS</sub>
 
 <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,flask,django,fastapi,postgres,mysql,sqlite,docker,git,github,linux,vscode&theme=dark" alt="React, Vite, Node.js, Express, Flask, Django, FastAPI, PostgreSQL, MySQL, SQLite, Docker, Git, GitHub, Linux and VS Code"/>
 
-**AI / ML**
+<br/><br/>
+
+<sub>AI / MACHINE LEARNING</sub>
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and scikit-learn"/>
 
 </div>
 
-## 04 · Currently learning
-
-- Data Structures & Algorithms
-- System Design
-- Agentic AI
-- Cloud and deployment
-
-## 05 · Let's connect
+## 04 &nbsp; / &nbsp; WHAT'S NEXT
 
 <div align="center">
 
-Open to learning, collaborating, and building interesting things.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2400&pause=900&color=5EEAD4&center=true&vCenter=true&width=600&lines=Deepening+my+DSA+fundamentals;Learning+System+Design;Building+with+Agentic+AI;Exploring+cloud+and+deployment" alt="Animated learning goals"/>
 
-[**Explore all my repositories →**](https://github.com/sizl06?tab=repositories)
+</div>
 
-<br/>
+## 05 &nbsp; / &nbsp; FIND ME
 
-*“Stay curious. Build consistently. Make it useful.”*
+<div align="center">
+
+If you're building something interesting, let's connect.
+
+<a href="https://github.com/sizl06?tab=repositories">EXPLORE REPOSITORIES ↗</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/harshal-bansal-690568214/">CONNECT ON LINKEDIN ↗</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=115&color=0:14B8A6,55:123C3A,100:0B1220" alt="Decorative animated footer"/>
+
+<sub>“STAY CURIOUS. BUILD WITH INTENT.”</sub>
 
 </div>
